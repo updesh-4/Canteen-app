@@ -1,0 +1,140 @@
+{
+  "snacks": [
+    {
+      "id": "1",
+      "name": "Samosa",
+      "price": 15,
+      "ordersCount": 142
+    },
+    {
+      "id": "2",
+      "name": "Sandwich",
+      "price": 30,
+      "ordersCount": 99
+    },
+    {
+      "id": "3",
+      "name": "Pakora",
+      "price": 20,
+      "ordersCount": 87
+    },
+    {
+      "id": "4",
+      "name": "Cold Coffee",
+      "price": 40,
+      "ordersCount": 156
+    },
+    {
+      "id": "5",
+      "name": "Fruit Salad",
+      "price": 35,
+      "ordersCount": 64
+    },
+    {
+      "id": "6",
+      "name": "Burger",
+      "price": 50,
+      "ordersCount": 120
+    },
+    {
+      "id": "7",
+      "name": "Pizza Slice",
+      "price": 60,
+      "ordersCount": 95
+    },
+    {
+      "id": "8",
+      "name": "Mango Shake",
+      "price": 45,
+      "ordersCount": 78
+    },
+    {
+      "name": "12",
+      "price": 12,
+      "ordersCount": 0,
+      "id": "hV66DRh"
+    }
+  ],
+  "students": [
+    {
+      "id": "1",
+      "name": "Rahul Sharma",
+      "referralCode": "RS2024001",
+      "totalSpent": 350
+    },
+    {
+      "id": "2",
+      "name": "Priya Singh",
+      "referralCode": "PS2024002",
+      "totalSpent": 520
+    },
+    {
+      "id": "3",
+      "name": "Amit Patel",
+      "referralCode": "AP2024003",
+      "totalSpent": 280
+    },
+    {
+      "name": "Updesh bajaj",
+      "referralCode": "UB098829",
+      "totalSpent": 30,
+      "id": "Njo6TiN"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "studentId": "1",
+      "snackId": "1",
+      "snackName": "Samosa",
+      "quantity": 2,
+      "payableAmount": 30,
+      "timestamp": "2026-01-28T10:30:00.000Z"
+    },
+    {
+      "id": "2",
+      "studentId": "1",
+      "snackId": "4",
+      "snackName": "Cold Coffee",
+      "quantity": 1,
+      "payableAmount": 40,
+      "timestamp": "2026-01-28T11:15:00.000Z"
+    },
+    {
+      "id": "3",
+      "studentId": "2",
+      "snackId": "6",
+      "snackName": "Burger",
+      "quantity": 1,
+      "payableAmount": 50,
+      "timestamp": "2026-01-29T12:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "studentId": "2",
+      "snackId": "7",
+      "snackName": "Pizza Slice",
+      "quantity": 2,
+      "payableAmount": 120,
+      "timestamp": "2026-01-29T13:30:00.000Z"
+    },
+    {
+      "id": "5",
+      "studentId": "3",
+      "snackId": "2",
+      "snackName": "Sandwich",
+      "quantity": 1,
+      "payableAmount": 30,
+      "timestamp": "2026-01-30T09:45:00.000Z"
+    },
+    {
+      "studentId": "Njo6TiN",
+      "snackId": "2",
+      "snackName": "Sandwich",
+      "quantity": 1,
+      "payableAmount": 30,
+      "timestamp": "2026-02-01T05:35:06.995Z",
+      "id": "_U0NA_4"
+    }
+  ]
+}
